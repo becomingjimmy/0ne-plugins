@@ -1,7 +1,7 @@
 {
   "name": "createskill",
   "description": "Create skills. USE WHEN create skill, new skill, skill structure. SkillSearch('createskill') for docs.",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "author": {
     "name": "0neOS"
   },
