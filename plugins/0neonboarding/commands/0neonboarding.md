@@ -1,11 +1,11 @@
 ---
-description: Interactive guided onboarding for new 0ne users. USE WHEN onboarding, start onboarding, lesson 1, lesson 2, lesson 3, lesson 4, lesson 5, next lesson, first lesson, welcome tour, getting started. Five progressive lessons from system tour to deep context interview.
+description: Interactive guided onboarding for new 0ne users. USE WHEN onboarding, start onboarding, lesson 1, lesson 2, lesson 3, lesson 4, lesson 5, lesson 6, next lesson, first lesson, welcome tour, getting started. Six progressive lessons, from system tour to deep context interview to using your 0ne Cloud from Claude on your phone.
 allowed-tools: ["Read", "Bash", "Glob", "AskUserQuestion"]
 ---
 
 # 0neOnboarding — 0ne Premium Skill
 
-Interactive guided onboarding for new 0ne users. USE WHEN onboarding, start onboarding, lesson 1, lesson 2, lesson 3, lesson 4, lesson 5, next lesson, first lesson, welcome tour, getting started. Five progressive lessons from system tour to deep context interview.
+Interactive guided onboarding for new 0ne users. USE WHEN onboarding, start onboarding, lesson 1, lesson 2, lesson 3, lesson 4, lesson 5, lesson 6, next lesson, first lesson, welcome tour, getting started. Six progressive lessons, from system tour to deep context interview to using your 0ne Cloud from Claude on your phone.
 
 ## Activation Check
 
