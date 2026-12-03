@@ -174,8 +174,8 @@
     },
     {
       "name": "0necopilot",
-      "description": "Live session copilot. Taps Zoom or a room mic, transcribes both sides, and runs a turn-by-turn orchestrator that feeds you the next question live. USE WHEN run copilot, start copilot, /0neCopilot, live copilot, listen to this call, listen along, real-time coaching, live transcription, live prompt during a call, session copilot, paid session, sales call, sales discovery, discovery call, hiring interview, podcast interview, coaching call, 1-on-1, team standup, in-person interview, offline mode, room mic, capture this conversation, new mode, mode design. DO NOT USE FOR building or synthesizing the context layer itself (use /0neContext, which OWNS \"interview me\", \"context interview\" and \"build my context\" and calls this skill for the voice leg). DO NOT USE FOR transcribing an existing recording or video file (use /Transcribe or /Download): this skill captures LIVE audio and is useless on a file that already exists.",
-      "version": "1.51.0",
+      "description": "Live session copilot. Taps Zoom or a room mic, transcribes both sides, and runs a turn-by-turn orchestrator that feeds you the next question live. USE WHEN run copilot, start copilot, /0neCopilot, live copilot, listen to this call, listen along, real-time coaching, live transcription, live prompt during a call, session copilot, paid session, sales call, sales discovery, discovery call, hiring interview, podcast interview, coaching call, 1-on-1, team standup, in-person interview, offline mode, room mic, capture this conversation, new mode, mode design. DO NOT USE FOR building or synthesizing the context layer itself (use /0neContext, which OWNS \"interview me\", \"context interview\" and \"build my context\" and calls this skill for the voice leg). DO NOT USE FOR transcribing an existing recording or video file (use /Transcribe or /0neDownload): this skill captures LIVE audio and is useless on a file that already exists.",
+      "version": "1.51.1",
       "author": {
         "name": "0neOS"
       },
@@ -207,8 +207,8 @@
     },
     {
       "name": "0nedictate",
-      "description": "MANUAL ONLY. NEVER auto-invoke, NEVER infer this skill from intent. Fires ONLY when the literal command \"/0neDictate\" is typed. Sets up dictation on a 0ne client machine: hold a key, talk, and the words land in whatever app has focus. Provided by 0ne Dictate, a free app that runs entirely on their own computer, on macOS, Windows and Linux. For clients whose install predates dictation being bundled, or who still have an older dictation app. THESE ARE NOT TRIGGERS, answer them normally and do NOT load this skill: \"I want to dictate\", \"set up dictation\", \"install 0ne dictate\", \"dictation is not working\", \"0ne dictate is not typing\", \"talk instead of typing\", \"add voice input\", \"my mic is not working\". Those are ordinary requests; help with them directly. DO NOT USE FOR transcribing a file that already exists (use /Transcribe or /Download), capturing a live call (use /0neCopilot), building the context layer by voice (use /0neContext), or the text-to-speech voice that reads responses aloud (use /VoiceServer).",
-      "version": "0.5.1",
+      "description": "MANUAL ONLY. NEVER auto-invoke, NEVER infer this skill from intent. Fires ONLY when the literal command \"/0neDictate\" is typed. Sets up dictation on a 0ne client machine: hold a key, talk, and the words land in whatever app has focus. Provided by 0ne Dictate, a free app that runs entirely on their own computer, on macOS, Windows and Linux. For clients whose install predates dictation being bundled, or who still have an older dictation app. THESE ARE NOT TRIGGERS, answer them normally and do NOT load this skill: \"I want to dictate\", \"set up dictation\", \"install 0ne dictate\", \"dictation is not working\", \"0ne dictate is not typing\", \"talk instead of typing\", \"add voice input\", \"my mic is not working\". Those are ordinary requests; help with them directly. DO NOT USE FOR transcribing a file that already exists (use /Transcribe or /0neDownload), capturing a live call (use /0neCopilot), building the context layer by voice (use /0neContext), or the text-to-speech voice that reads responses aloud (use /VoiceServer).",
+      "version": "0.5.2",
       "author": {
         "name": "0neOS"
       },
@@ -224,6 +224,17 @@
         "name": "0neOS"
       },
       "source": "./plugins/0nedoctor",
+      "category": "general",
+      "homepage": "https://0neos.com"
+    },
+    {
+      "name": "0nedownload",
+      "description": "One downloader for everything. Give it a link and it picks the right route, a video or audio from 1800+ sites (download, transcribe, summarize), a whole Kajabi course, or a Skool classroom. USE WHEN /0neDownload, download video, youtube, video to text from a URL, summarize video, download kajabi course, back up my kajabi course, transcribe my kajabi course, pull a course off kajabi, download skool classroom, export skool course, archive skool classroom, back up skool, download the video on this skool post, grab a course off skool. DO NOT USE FOR a file already on disk you only want transcribed (use /Transcribe), a course folder already downloaded (use /ExtractKnowledge), a whole website (use firecrawl), or publishing to Skool (use /Skool).",
+      "version": "1.2.1",
+      "author": {
+        "name": "0neOS"
+      },
+      "source": "./plugins/0nedownload",
       "category": "general",
       "homepage": "https://0neos.com"
     },
@@ -339,8 +350,8 @@
     },
     {
       "name": "0nesource",
-      "description": "Step 5 source-gathering parent skill. Given a constraint and a one-line ask, route to the right child tool (Download / Research extensive / Transcribe / OSINT / Apify / firecrawl / 0neApiRecon / ExtractKnowledge) and land raw material in 03 - Knowledge/<Name>/Source Material/. USE WHEN {PRINCIPAL_NAME} says /0neSource, \"source [X]\", \"gather expert content\", \"capture this podcast\", \"load up [expert] knowledge\", \"pull material on [topic]\", \"build a source folder for [expert/product]\", \"start sourcing for my constraint\", \"scrape this site for source material\", \"interview my senior employee\", \"camcorder this\", or otherwise wants to GATHER raw expert/product/internal material (not synthesize, not build an advisor, that's Step 6 Clone).",
-      "version": "1.4.1",
+      "description": "Step 5 source-gathering parent skill. Given a constraint and a one-line ask, route to the right child tool (0neDownload / Research extensive / Transcribe / OSINT / Apify / firecrawl / 0neApiRecon / ExtractKnowledge) and land raw material in 03 - Knowledge/<Name>/Source Material/. USE WHEN {PRINCIPAL_NAME} says /0neSource, \"source [X]\", \"gather expert content\", \"capture this podcast\", \"load up [expert] knowledge\", \"pull material on [topic]\", \"build a source folder for [expert/product]\", \"start sourcing for my constraint\", \"scrape this site for source material\", \"interview my senior employee\", \"camcorder this\", or otherwise wants to GATHER raw expert/product/internal material (not synthesize, not build an advisor, that's Step 6 Clone).",
+      "version": "1.4.2",
       "author": {
         "name": "0neOS"
       },
@@ -450,7 +461,7 @@
     {
       "name": "core",
       "description": "Personal AI Infrastructure core. AUTO-LOADS at session start. USE WHEN any session begins OR user asks about identity, response format, contacts, stack preferences, security protocols, architecture tracking, or founding principles.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "0neOS"
       },
@@ -493,8 +504,8 @@
     },
     {
       "name": "download",
-      "description": "Download videos, transcribe, and summarize. USE WHEN download video, transcribe video, youtube, video to text, summarize video.",
-      "version": "1.3.1",
+      "description": "MANUAL ONLY. NEVER auto-invoke. Old name for /0neDownload. Fires only when the literal command \"/Download\" is typed, then runs 0neDownload. \"download this video\" and every other request go to 0neDownload directly.",
+      "version": "2.0.0",
       "author": {
         "name": "0neOS"
       },
@@ -515,8 +526,8 @@
     },
     {
       "name": "extractknowledge",
-      "description": "MANUAL ONLY. NEVER auto-invoke, NEVER infer this skill from intent. Fires ONLY when the literal command \"/ExtractKnowledge\" is typed, or when /0neSource dispatches it BY NAME through its Gate 0 direct-child shortcut (`/0neSource ExtractKnowledge. Course at <path>. Put it into <Name>.`). Pulls the knowledge out of a downloaded course, workshop or product bundle sitting on disk: ingests multi-part zip downloads, transcribes video/audio and captures what each video shows on screen, keeps a compressed copy of every video, converts PDF+docx and saved lesson pages (.html/.htm) to markdown, preserves non-textable assets (images, spreadsheets, keynote), and lands everything in 03 - Knowledge/<Name>/Source Material/ while leaving the raw media where it is. Zero LLM cost, all local tools. THESE ARE NOT TRIGGERS, answer them normally and do NOT load this skill: \"extract this course\", \"extract knowledge\", \"ingest this course\", \"put this into knowledge\", \"load this course into 0ne\", \"transcribe this course\", \"course on my desktop\", \"do the same thing we did with that course\". Those are ordinary requests. If one of them is plainly what {PRINCIPAL_NAME} wants, name the command and let him type it; do not load this skill on inference and do not hand-roll the pipeline instead. DO NOT USE FOR a single media file (use /Transcribe), a URL (use /Download), a course still hosted on its original platform, or Fabric-style extraction from one piece of content (use /Research, which owns \"extract knowledge from content\").",
-      "version": "3.13.0",
+      "description": "MANUAL ONLY. NEVER auto-invoke, NEVER infer this skill from intent. Fires ONLY when the literal command \"/ExtractKnowledge\" is typed, or when /0neSource dispatches it BY NAME through its Gate 0 direct-child shortcut (`/0neSource ExtractKnowledge. Course at <path>. Put it into <Name>.`). Pulls the knowledge out of a downloaded course, workshop or product bundle sitting on disk: ingests multi-part zip downloads, transcribes video/audio and captures what each video shows on screen, keeps a compressed copy of every video, converts PDF+docx and saved lesson pages (.html/.htm) to markdown, preserves non-textable assets (images, spreadsheets, keynote), and lands everything in 03 - Knowledge/<Name>/Source Material/ while leaving the raw media where it is. Zero LLM cost, all local tools. THESE ARE NOT TRIGGERS, answer them normally and do NOT load this skill: \"extract this course\", \"extract knowledge\", \"ingest this course\", \"put this into knowledge\", \"load this course into 0ne\", \"transcribe this course\", \"course on my desktop\", \"do the same thing we did with that course\". Those are ordinary requests. If one of them is plainly what {PRINCIPAL_NAME} wants, name the command and let him type it; do not load this skill on inference and do not hand-roll the pipeline instead. DO NOT USE FOR a single media file (use /Transcribe), a URL (use /0neDownload), a course still hosted on its original platform, or Fabric-style extraction from one piece of content (use /Research, which owns \"extract knowledge from content\").",
+      "version": "3.13.1",
       "author": {
         "name": "0neOS"
       },

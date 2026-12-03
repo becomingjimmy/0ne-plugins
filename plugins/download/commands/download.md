@@ -1,11 +1,11 @@
 ---
-description: Download videos, transcribe, and summarize. USE WHEN download video, transcribe video, youtube, video to text, summarize video.
+description: MANUAL ONLY. NEVER auto-invoke. Old name for /0neDownload. Fires only when the literal command "/Download" is typed, then runs 0neDownload. "download this video" and every other request go to 0neDownload directly.
 allowed-tools: ["Read", "Bash", "Glob", "AskUserQuestion"]
 ---
 
 # Download — 0ne Premium Skill
 
-Download videos, transcribe, and summarize. USE WHEN download video, transcribe video, youtube, video to text, summarize video.
+MANUAL ONLY. NEVER auto-invoke. Old name for /0neDownload. Fires only when the literal command "/Download" is typed, then runs 0neDownload. "download this video" and every other request go to 0neDownload directly.
 
 ## Activation Check
 

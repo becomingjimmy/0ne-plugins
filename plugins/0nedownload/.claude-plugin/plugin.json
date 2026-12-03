@@ -1,0 +1,10 @@
+{
+  "name": "0nedownload",
+  "description": "One downloader for everything. Give it a link and it picks the right route, a video or audio from 1800+ sites (download, transcribe, summarize), a whole Kajabi course, or a Skool classroom. USE WHEN /0neDownload, download video, youtube, video to text from a URL, summarize video, download kajabi course, back up my kajabi course, transcribe my kajabi course, pull a course off kajabi, download skool classroom, export skool course, archive skool classroom, back up skool, download the video on this skool post, grab a course off skool. DO NOT USE FOR a file already on disk you only want transcribed (use /Transcribe), a course folder already downloaded (use /ExtractKnowledge), a whole website (use firecrawl), or publishing to Skool (use /Skool).",
+  "version": "1.2.1",
+  "author": {
+    "name": "0neOS"
+  },
+  "category": "general",
+  "homepage": "https://0neos.com"
+}
