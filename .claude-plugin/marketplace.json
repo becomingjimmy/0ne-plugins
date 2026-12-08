@@ -98,7 +98,7 @@
     {
       "name": "0necloudmerge",
       "description": "Merge a standalone app into your 0ne Cloud as a mini-app. USE WHEN merging app, refactor app for cloud, migrate to cloud, integrate app, fold into cloud, mini-app conversion, move app to cloud.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": {
         "name": "0neOS"
       },
@@ -120,7 +120,7 @@
     {
       "name": "0necloudpublish",
       "description": "Publish your changes to make them live. USE WHEN publish, go live, make it live, push changes, ship it, deploy, put it online.",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "author": {
         "name": "0neOS"
       },
@@ -230,7 +230,7 @@
     {
       "name": "0nedownload",
       "description": "One downloader for everything. Give it a link and it picks the right route, a video or audio from 1800+ sites (download, transcribe, summarize), a whole Kajabi course, or a Skool classroom. USE WHEN /0neDownload, download video, youtube, video to text from a URL, summarize video, download kajabi course, back up my kajabi course, transcribe my kajabi course, pull a course off kajabi, download skool classroom, export skool course, archive skool classroom, back up skool, download the video on this skool post, grab a course off skool. DO NOT USE FOR a file already on disk you only want transcribed (use /Transcribe), a course folder already downloaded (use /ExtractKnowledge), a whole website (use firecrawl), or publishing to Skool (use /Skool).",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": {
         "name": "0neOS"
       },
@@ -318,7 +318,7 @@
     {
       "name": "0neplan",
       "description": "The plan before the plan, a thought partner that finds the real goal before designing a build. USE WHEN /0nePlan, \"0ne plan\", \"help me plan this build\", \"design a solution for\", \"plan out this app\", \"I have an idea I want to plan\", \"think through this build with me\", \"what's the best way to build\", \"architect this for me\", OR before handing a build to plan mode / Algorithm mode. Runs a four-phase arc: extract the true goal, brainstorm solutions, match to what 0ne already owns, hand a designed plan to Build.",
-      "version": "0.12.0",
+      "version": "0.12.1",
       "author": {
         "name": "0neOS"
       },
@@ -329,7 +329,7 @@
     {
       "name": "0neproject",
       "description": "Create a new project with proper infrastructure, and set up the hub pattern for running a project across several sessions. USE WHEN starting a new project, \"let's build\", \"let's start\", \"new project for\", \"kick off a project\", or whenever {PRINCIPAL_NAME} is beginning multi-session work, OR when asked to coordinate an EXISTING project across sessions: \"act as the hub\", \"be the hub for\", \"hub for my project\", \"manage this with linked sessions\", \"launch linked sessions and keep track\", \"orchestrate this project\", \"catch up on what is there then manage it\". Auto-creates the project folder under 02 - Projects/ with AGENTS.md (plus a one-line CLAUDE.md) and PROJECT-STATE.md; for an existing project it adds the Coordination and Decisions sections instead of creating anything.",
-      "version": "1.6.0",
+      "version": "1.7.2",
       "author": {
         "name": "0neOS"
       },
